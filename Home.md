@@ -5,7 +5,11 @@ Much of this project inherits from the [GBE_D](https://github.com/webbhm/GBE-Dig
 
 The following projects are a part of this project:
 
-* Digital light control of the LED pannel
-* Flask server for local data display
-* MQTT for remote control of local functions
-* MongoDB data storage in the cloud
+* [Lights](https://github.com/webbhm/GBE_Test/wiki/Lights): Digital light control of the LED pannel
+* [Flask](https://github.com/webbhm/GBE_Test/wiki/Flask) server for local data display
+* [MQTT](https://github.com/webbhm/GBE_Test/wiki/MQTT) for remote control of local functions
+* [MongoDB](https://github.com/webbhm/GBE_Test/wiki/MongoDB) data storage in the cloud
+* [Sensors](https://github.com/webbhm/GBE_Test/wiki/Sensors)
+
+# Software
+# References
