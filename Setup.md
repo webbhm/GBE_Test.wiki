@@ -10,3 +10,6 @@ Used for MQTT
 Used for legacy charting
 * pandas - heavy duty data structures
 * pybal - used for svg charting
+
+* pip install Werkzeug --upgrade
+the version installed with Flask is old and does not support ProxyFix.  ProxyFix is needed to prepend the location to page reqeusts
